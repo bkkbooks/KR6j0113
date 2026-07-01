@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0113/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 釋迦牟尼佛成道在菩提樹降魔讚
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0941.xml
+    old_id: T19n0941
+hash: sha256:892c7400d25beaff24f14460d13dc6a215c9c26057364b6187be1b1ce51f0138

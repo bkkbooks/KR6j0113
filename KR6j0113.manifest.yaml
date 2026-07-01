@@ -1,0 +1,41 @@
+canonical_identifier: bkk:krp/KR6j0113/v1
+canonical_location: https://kanripo.org/bkk/KR6j0113/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 釋迦牟尼佛成道在菩提樹降魔讚
+  identifiers:
+    alt_id:
+    - T19n0941
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0941.xml
+    old_id: T19n0941
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0113_000.yaml, hash: 'sha256:892c7400d25beaff24f14460d13dc6a215c9c26057364b6187be1b1ce51f0138'}
+  - {seq: 1, filename: KR6j0113_001.yaml, hash: 'sha256:292f9824d6c058c55d7d420e81dd35e4ecb7539c4a05c1943d1e217ce3510c6c'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0113_001.markers.yaml, hash: 'sha256:3f9e943e1a77a0754bbbb2da7beb4c08ebd862ad3114752d2b185c5c5fa3a168'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0113_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1012
+  label: '釋迦牟尼佛成道在菩提樹降魔
+
+    讚'
+  type: juan
+  level: 1
+hash: sha256:fda8b5d659feed986d015dd240c684983987299a2f5796b89510b5fe9a65c4d3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: T

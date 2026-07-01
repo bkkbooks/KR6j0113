@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6j0113/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0113/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 釋迦牟尼佛成道在菩提樹降魔讚
+  identifiers:
+    krp: KR6j0113
+    cbeta: T19n0941
+    cbeta_old_id: T19n0941
+    authorityid: CA0003115
+    json_key: T0941
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0941.xml
+    old_id: T19n0941
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0113_000-T.yaml, hash: 'sha256:892c7400d25beaff24f14460d13dc6a215c9c26057364b6187be1b1ce51f0138'}
+  - {seq: 1, filename: KR6j0113_001-T.yaml, hash: 'sha256:761e97d33f450077945824764a27ebee7abb572fb6e92448d640f0e2070df916'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0113_000-T.markers.yaml, hash: 'sha256:0a73b42cfbb1ca9ece25df7a82edf5bc28d42db524252dbd67e7b7dc66ded9f7'}
+  - {seq: 1, role: markers, filename: assets/KR6j0113_001-T.markers.yaml, hash: 'sha256:8281c41e0f86e7962a07e7c96d585717813c94aa37b931f5d428fb41ed8b07db'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0113_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1012
+  label: '釋迦牟尼佛成道在菩提樹降魔
+
+    讚'
+  type: juan
+  level: 1
+hash: sha256:98ad610eae8865691c99771fc4244cf5432e91dd0a2830abcbe22d70b19785fd
