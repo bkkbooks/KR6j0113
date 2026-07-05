@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0113_000.yaml, hash: 'sha256:892c7400d25beaff24f14460d13dc6a215c9c26057364b6187be1b1ce51f0138'}
-  - {seq: 1, filename: KR6j0113_001.yaml, hash: 'sha256:292f9824d6c058c55d7d420e81dd35e4ecb7539c4a05c1943d1e217ce3510c6c'}
+  - {seq: 1, filename: KR6j0113_001.yaml, hash: 'sha256:761e97d33f450077945824764a27ebee7abb572fb6e92448d640f0e2070df916'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0113_001.markers.yaml, hash: 'sha256:3f9e943e1a77a0754bbbb2da7beb4c08ebd862ad3114752d2b185c5c5fa3a168'}
+  - {seq: 0, role: markers, filename: assets/KR6j0113_000.markers.yaml, hash: 'sha256:c2c3d2aa46357bf628e071bed2b46b478bc30a3c309ba289a4a73f676b17db4a'}
+  - {seq: 1, role: markers, filename: assets/KR6j0113_001.markers.yaml, hash: 'sha256:550d040f263a30eb938303af6e7933fb83eb631705f472847b560bac4800b1ae'}
 table_of_contents:
 - ref:
     seq: 1
@@ -33,9 +34,6 @@ table_of_contents:
     讚'
   type: juan
   level: 1
-hash: sha256:fda8b5d659feed986d015dd240c684983987299a2f5796b89510b5fe9a65c4d3
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:be4c44a1af13df469ef047dcefb2c27ddb29eeaa21c0b094f668532130647796
 editions:
 - short: T
