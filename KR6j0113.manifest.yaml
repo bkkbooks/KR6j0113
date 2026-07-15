@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0113/v1
 canonical_location: https://kanripo.org/bkk/KR6j0113/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 釋迦牟尼佛成道在菩提樹降魔讚
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6j0113_000.yaml, hash: 'sha256:892c7400d25beaff24f14460d13dc6a215c9c26057364b6187be1b1ce51f0138'}
-  - {seq: 1, filename: KR6j0113_001.yaml, hash: 'sha256:761e97d33f450077945824764a27ebee7abb572fb6e92448d640f0e2070df916'}
+  - {seq: 1, filename: KR6j0113_001.yaml, hash: 'sha256:d62438655b882070e5c526134be7ecb5281c121331647ddce3b4003ddd498544'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0113_000.markers.yaml, hash: 'sha256:c2c3d2aa46357bf628e071bed2b46b478bc30a3c309ba289a4a73f676b17db4a'}
-  - {seq: 1, role: markers, filename: assets/KR6j0113_001.markers.yaml, hash: 'sha256:550d040f263a30eb938303af6e7933fb83eb631705f472847b560bac4800b1ae'}
+  - {seq: 1, role: markers, filename: assets/KR6j0113_001.markers.yaml, hash: 'sha256:b0b881696fc5c6454edd74880e0f9cb47f9364c7792f66ff9a6df0002d2591d0'}
 table_of_contents:
 - ref:
     seq: 1
@@ -34,6 +34,9 @@ table_of_contents:
     讚'
   type: juan
   level: 1
-hash: sha256:be4c44a1af13df469ef047dcefb2c27ddb29eeaa21c0b094f668532130647796
+hash: sha256:d86e568267e3efe5ce2d5e6342e4dab473c8a40cfed47849d8182368816663c7
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
